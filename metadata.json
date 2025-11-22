@@ -1,0 +1,5 @@
+{
+  "name": "去水印V1.0",
+  "description": "基于 Google Gemini AI 的智能图像去水印工具，支持交互式涂抹与实时对比。",
+  "requestFramePermissions": []
+}
